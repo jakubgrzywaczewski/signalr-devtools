@@ -294,6 +294,7 @@ body {
   display: none;
 }
 
+/* biome-ignore lint/style/noDescendingSpecificity: .details-relations is outside .toolbar, so these buttons never match .toolbar button:hover. */
 .details-relations button {
   padding: 0.3rem 0.5rem;
   border: 1px solid #0a84ff;
@@ -375,6 +376,7 @@ body {
 }
 
 .insight-table th,
+/* biome-ignore lint/style/noDescendingSpecificity: .insight-table lives in #insightsView, never inside .table-wrapper. */
 .insight-table td {
   padding: 0.45rem 0.55rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -445,12 +447,14 @@ body {
 }
 
 .timeline-table-wrapper th,
+/* biome-ignore lint/style/noDescendingSpecificity: .timeline-table-wrapper lives in #timelineView, never inside .table-wrapper. */
 .timeline-table-wrapper td {
   padding: 0.45rem 0.55rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   text-align: left;
 }
 
+/* biome-ignore lint/style/noDescendingSpecificity: .timeline-table-wrapper lives in #timelineView, never inside .table-wrapper. */
 .timeline-table-wrapper tbody tr {
   cursor: pointer;
 }
